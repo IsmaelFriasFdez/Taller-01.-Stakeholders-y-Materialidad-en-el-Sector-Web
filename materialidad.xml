@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empresa_sostenible>
+    <stakeholders>
+        <stakeholder descripcion="Accionista">
+            <interes>Alto</interes>
+        </stakeholder>
+        <stakeholder descripcion="Empleado">
+            <interes>Medio</interes>
+        </stakeholder>
+        <stakeholder descripcion="Usuario">
+            <interes>Bajo</interes>
+        </stakeholder>
+    </stakeholders>
+    <tema_principal descripcion="Seguridad de la información y privacidad de datos">
+        <descripcion>Implementación de medidas de seguridad y organizativas para proteger la información y garantizar la privacidad de los datospara proteger la confidencialidad, integridad y disponibilidad de los datos de clientes y usuarios.</descripcion>
+        <nivel_impacto>
+            <ambiente nivel="Alto">Eficiencia digital</ambiente>
+            <social nivel="Alto">Confianza y ética</social>
+            <gobernanza nivel="Alto">Gestión de riesgos</gobernanza>
+        </nivel_impacto>
+    </tema_principal>
+    <tema_principal descripcion="Accesibilidad web">
+        <descripcion>Implementación de prácticas y tecnologías que permiten a todas las personas, independientemente de sus capacidades, acceder y utilizar de manera efectiva los contenidos y servicios en línea.</descripcion>
+        <nivel_impacto>
+            <ambiente nivel="Alto">Reduce la huella de carbono digital</ambiente>
+            <social nivel="Alto">Experiencia mejorada para cualquier usuario</social>
+            <gobernanza nivel="Alto">Ventaja competitiva</gobernanza>
+        </nivel_impacto>
+    </tema_principal>
+    <tema_principal descripcion="Desarrollo tecnológico">
+        <descripcion>Implementación de nuevas tecnologías y soluciones innovadoras para mejorar los productos y servicios.</descripcion>
+        <nivel_impacto>
+            <ambiente nivel="Alto">Innovación y competitividad</ambiente>
+            <social nivel="Alto">Mejora en la experiencia del usuario</social>
+            <gobernanza nivel="Alto">Gestión eficiente de recursos</gobernanza>
+        </nivel_impacto>
+    </tema_principal>
+</empresa_sostenible>
